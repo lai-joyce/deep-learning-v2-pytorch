@@ -1,4 +1,4 @@
-opencv-python==3.2.0.6
+opencv-python>=4.8.0
 jupyter
 matplotlib
 pandas
@@ -14,3 +14,6 @@ ipykernel
 bokeh
 pickleshare
 jupyter-server>=2.7.2 # not directly required, pinned by Snyk to avoid a vulnerability
+tornado>=6.4.2
+urllib3>=2.5.0
+setuptools>=78.1.1
